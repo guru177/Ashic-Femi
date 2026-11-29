@@ -1,0 +1,6 @@
+# Test & Scratch
+scratch/
+scratch_*
+test_*
+*.tmp
+*.log
