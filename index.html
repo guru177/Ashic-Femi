@@ -273,16 +273,18 @@
       align-items: center;
       justify-content: center;
       text-align: center;
+      overflow: visible;
     }
 
     .title-our {
       display: block;
       font-family: "Great Vibes", "Alex Brush", var(--f-script);
       font-size: clamp(34px, 12cqw, 52px);
-      line-height: 1.05;
+      line-height: 1.25;
+      padding: .25em 2cqw .1em;
+      overflow: visible;
       color: #384924;
       margin: 0 auto;
-      padding: 0 2cqw;
       text-align: center;
     }
 
@@ -337,7 +339,7 @@
     }
 
     .anim .title-our {
-      clip-path: inset(0 100% 0 0);
+      clip-path: inset(-40% 100% -40% -10%);
       opacity: .2;
     }
 
@@ -438,7 +440,7 @@
 
     @keyframes write {
       to {
-        clip-path: inset(0 0 0 0);
+        clip-path: inset(-40% -10% -40% -10%);
         opacity: 1;
       }
     }
